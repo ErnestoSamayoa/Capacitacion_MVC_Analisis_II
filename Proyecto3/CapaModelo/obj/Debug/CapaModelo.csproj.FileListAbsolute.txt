@@ -1,0 +1,6 @@
+C:\Users\samay\Downloads\Proyecto3\CapaModelo\bin\Debug\CapaModelo.dll
+C:\Users\samay\Downloads\Proyecto3\CapaModelo\bin\Debug\CapaModelo.pdb
+C:\Users\samay\Downloads\Proyecto3\CapaModelo\obj\Debug\CapaModelo.csproj.CoreCompileInputs.cache
+C:\Users\samay\Downloads\Proyecto3\CapaModelo\obj\Debug\CapaModelo.dll
+C:\Users\samay\Downloads\Proyecto3\CapaModelo\obj\Debug\CapaModelo.pdb
+C:\Users\samay\Downloads\Proyecto3\CapaModelo\obj\Debug\CapaModelo.csproj.AssemblyReference.cache
